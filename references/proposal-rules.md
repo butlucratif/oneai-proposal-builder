@@ -1,5 +1,14 @@
 # Règles de proposition OneAI
 
+## Marque visible
+
+OneAI désigne l'accompagnement et reste strictement interne. Aucun livrable consultable par le prospect ne doit afficher OneAI, le nom du skill, le dépôt GitHub ou une mention laissant croire que OneAI est le prestataire.
+
+- Si l'identité du membre ou de son agence est fournie, utilise son nom, son logo et ses coordonnées.
+- Si elle est absente, emploie une identité documentaire neutre : « Proposition commerciale », « Proposition R2 » ou « Document de cadrage ».
+- N'invente jamais un nom d'agence, un logo ou une relation de marque.
+- Les mentions internes peuvent rester dans les fichiers d'instructions et les données techniques non exposées.
+
 ## Positionnement
 
 La proposition ne doit pas ressembler à un catalogue de fonctionnalités. Elle doit montrer une compréhension précise de la situation, une transformation réaliste du processus et une méthode de validation.

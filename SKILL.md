@@ -43,6 +43,8 @@ Utilise les éléments pertinents parmi : ouverture personnalisée, situation ac
 
 ## Garde-fous commerciaux
 
+- OneAI est l'accompagnement interne des membres : ne fais jamais apparaître « OneAI », le nom du skill ou son dépôt dans une page, un PDF ou un document destiné au prospect.
+- Utilise uniquement l'identité du membre, de son agence ou une marque explicitement validée. Si elle manque, adopte une présentation neutre (« Proposition commerciale ») sans inventer de nom d'agence ni de logo.
 - Respecte `proposal_guardrails.verified_claims` et `forbidden_claims`.
 - Ne présente jamais une `solution_direction` comme vendue ou techniquement validée.
 - N'invente aucun prix. Si le prix manque, affiche « Investissement à définir après validation du périmètre » ou demande le prix si l'utilisateur veut une version finale.
