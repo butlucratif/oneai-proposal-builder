@@ -1,0 +1,90 @@
+schema_version: "1.0"
+analysis_type: "oneai_r1"
+company:
+  name: "Atelier Exemple"
+  activity: "Conseil créatif"
+  size: null
+  location: null
+  website: null
+meeting:
+  date: null
+  company_contact:
+    name: null
+    role: null
+  seller:
+    name: null
+executive_summary: "L'entreprise consacre 1 h à 1 h 30 par jour à rechercher et contacter quatre à cinq prospects. Elle souhaite augmenter le volume tout en conservant une validation humaine et une personnalisation suffisante."
+current_processes:
+  - name: "Prospection personnalisée"
+    trigger: "Besoin de nouveaux prospects"
+    steps:
+      - "Rechercher des entreprises"
+      - "Vérifier chaque entreprise"
+      - "Personnaliser un message"
+      - "Traiter les réponses"
+    people: ["Dirigeant"]
+    tools: ["Assistant conversationnel"]
+    frequency: "Quotidienne"
+    volume: "4 à 5 prospects par jour"
+    expected_result: "Obtenir des échanges avec des prospects pertinents"
+    evidence:
+      - timestamp: "08:40"
+        quote: "Je passe entre une heure et une heure et demie tous les jours."
+confirmed_problems:
+  - title: "Prospection manuelle peu capacitaire"
+    process: "Prospection personnalisée"
+    description: "La recherche et la personnalisation prennent 1 h à 1 h 30 par jour pour quatre à cinq prospects."
+    impacts:
+      time: "1 h à 1 h 30 par jour"
+      money: null
+      quality: null
+      risk: null
+      capacity: "4 à 5 prospects par jour"
+      frustration: null
+    importance: "high"
+    confidence: "high"
+    evidence:
+      - timestamp: "08:40"
+        quote: "Je passe entre une heure et une heure et demie tous les jours."
+stated_goals:
+  - "Augmenter le volume de prospection"
+  - "Conserver une personnalisation suffisante"
+current_tools: ["Assistant conversationnel"]
+constraints:
+  - "Validation humaine avant envoi"
+objections:
+  - "Crainte d'investir sans résultat mesurable"
+decision_criteria:
+  - "Résultat mesurable"
+commercial_preferences: []
+commitments_made: []
+unknowns:
+  - topic: "Critères de qualification"
+    why_it_matters: "Ils déterminent les entreprises à sélectionner."
+contradictions: []
+questions_for_r2:
+  - question: "Quels critères définissent un prospect qualifié ?"
+    purpose: "Formaliser les règles de sélection."
+    priority: "high"
+solution_directions:
+  - title: "Workflow semi-automatisé de prospection"
+    linked_problem: "Prospection manuelle peu capacitaire"
+    expected_effect: "Réduire le temps de préparation et augmenter le nombre de prospects traités."
+    status: "to_validate"
+    confidence: "medium"
+    prerequisites: ["Critères de qualification", "Sources de données"]
+    risks: ["Personnalisation insuffisante"]
+proposal_guardrails:
+  verified_claims:
+    - "Le processus prend 1 h à 1 h 30 par jour."
+    - "Le processus traite quatre à cinq prospects par jour."
+  forbidden_claims:
+    - "Un nombre de ventes est garanti."
+    - "Un ROI est démontré."
+  figures_allowed:
+    - "1 h à 1 h 30 par jour"
+    - "4 à 5 prospects par jour"
+  figures_missing:
+    - "Budget"
+    - "Taux de conversion"
+  recommended_next_step: "Valider le périmètre et les critères de qualification au R2."

@@ -1,0 +1,6 @@
+interface:
+  display_name: "OneAI Proposal Builder"
+  short_description: "Transforme un R1 en proposition web"
+  default_prompt: "Utilise $oneai-proposal-builder : crée la proposition commerciale à partir de ce brief R1."
+policy:
+  allow_implicit_invocation: true
