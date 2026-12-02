@@ -20,12 +20,13 @@ Lis [references/input-contract.md](references/input-contract.md) pour interprét
 ## Workflow
 
 1. Valide le brief : problèmes confirmés, preuves, inconnues, directions à valider et garde-fous.
-2. Distingue ce qui peut être affirmé de ce qui doit rester « à confirmer ensemble ».
-3. Prépare une architecture éditoriale adaptée au contenu. N'ajoute pas une section vide uniquement pour respecter un template.
-4. Définis une direction visuelle liée à l'entreprise, son métier et la nature de la solution. Si un site ou une identité sont fournis, observe-les sans les copier servilement.
-5. Construis la page dans la stack déjà présente. S'il n'existe aucun projet, utilise le shell statique de `assets/proposal-shell/` comme point de départ et adapte-le profondément.
-6. Vérifie le responsive, l'accessibilité, l'impression/PDF, les états sans données et la lisibilité de tous les chiffres.
-7. Présente la page localement. Ne la déploie et ne l'envoie jamais sans demande explicite.
+2. Construis pour chaque problème significatif une correspondance visible : « Vous nous avez dit » → « Ce que cela révèle » → « Ce que nous proposons » → « Comment nous le vérifierons ».
+3. Distingue ce qui peut être affirmé de ce qui doit rester « à confirmer ensemble ».
+4. Prépare une architecture éditoriale adaptée au contenu. N'ajoute pas une section vide uniquement pour respecter un template.
+5. Définis une direction visuelle liée à l'entreprise, son métier et la nature de la solution. Si un site ou une identité sont fournis, observe-les sans les copier servilement.
+6. Construis la page dans la stack déjà présente. S'il n'existe aucun projet, utilise le shell statique de `assets/proposal-shell/` comme point de départ et adapte-le profondément.
+7. Vérifie le responsive, l'accessibilité, l'impression/PDF, les états sans données et la lisibilité de tous les chiffres.
+8. Présente la page localement. Ne la déploie et ne l'envoie jamais sans demande explicite.
 
 ## Contenu attendu
 
@@ -33,6 +34,7 @@ La proposition doit répondre à cinq questions :
 
 - Qu'avons-nous compris de votre fonctionnement actuel ?
 - Où se trouve la friction réellement confirmée ?
+- Quelle réponse précise proposons-nous à chaque friction et sur quelle parole repose-t-elle ?
 - Quel changement proposons-nous et qu'est-ce qui reste humain ?
 - Comment allons-nous mesurer si cela fonctionne ?
 - Quelle décision devons-nous prendre ensemble maintenant ?

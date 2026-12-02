@@ -66,6 +66,25 @@ questions_for_r2:
   - question: "Quels critères définissent un prospect qualifié ?"
     purpose: "Formaliser les règles de sélection."
     priority: "high"
+problem_solution_mappings:
+  - source_quote:
+      timestamp: "08:40"
+      quote: "Je passe entre une heure et une heure et demie tous les jours."
+    confirmed_problem: "Prospection manuelle peu capacitaire"
+    operational_consequence: "Le temps de recherche, de vérification et de préparation limite le nombre de prospects traités."
+    proposed_response:
+      title: "Préparation assistée de la prospection"
+      type: "workflow"
+      description: "Rechercher selon des critères validés, rassembler les informations utiles et préparer une base de message."
+      role_of_ai: "Préparer la recherche et une première personnalisation."
+      role_of_humans: "Choisir le prospect, ajuster le message et valider avant envoi."
+    rationale: "La réponse cible les étapes répétitives tout en conservant le jugement humain."
+    status: "to_validate"
+    confidence: "medium"
+    prerequisites: ["Critères de qualification", "Sources de données autorisées"]
+    success_metrics: ["Temps de préparation par prospect", "Nombre de prospects préparés", "Taux de propositions acceptées par le dirigeant"]
+    questions_to_validate: ["Quel niveau de personnalisation doit être conservé ?"]
+    risks: ["Personnalisation insuffisante"]
 solution_directions:
   - title: "Workflow semi-automatisé de prospection"
     linked_problem: "Prospection manuelle peu capacitaire"

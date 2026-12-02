@@ -22,6 +22,7 @@ commitments_made: []
 unknowns: []
 contradictions: []
 questions_for_r2: []
+problem_solution_mappings: []
 solution_directions: []
 proposal_guardrails:
   verified_claims: []
@@ -40,6 +41,7 @@ Avant la construction, vérifie :
 - que tous les chiffres affichés figurent dans `figures_allowed` ou sont calculés explicitement ;
 - que les affirmations interdites ne sont ni paraphrasées ni suggérées visuellement ;
 - que les inconnues critiques restent visibles dans la proposition.
+- que chaque correspondance relie une citation réelle, un problème confirmé, une réponse au statut `to_validate` et des critères de succès observables.
 
 ## Données complémentaires facultatives
 

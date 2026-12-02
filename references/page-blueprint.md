@@ -30,6 +30,12 @@ Ce que nous avons compris
 ├── friction confirmée
 └── impacts connus / inconnus
 
+Vos mots, notre réponse
+├── citation courte du R1
+├── problème compris
+├── réponse proposée et part humaine
+└── indicateurs + éléments à confirmer
+
 Le changement proposé
 ├── avant / après
 ├── ce qui est automatisé

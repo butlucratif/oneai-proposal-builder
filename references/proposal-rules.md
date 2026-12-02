@@ -8,9 +8,10 @@ La proposition ne doit pas ressembler à un catalogue de fonctionnalités. Elle 
 
 1. **Reconnaissance** : reformuler la situation avec les mots du prospect.
 2. **Clarté** : visualiser le processus actuel et la friction.
-3. **Transformation** : présenter le processus proposé et la place de l'humain.
-4. **Réduction du risque** : expliquer le pilote, les mesures et les validations.
-5. **Décision** : rendre la prochaine étape évidente.
+3. **Correspondance** : relier les mots du prospect à une réponse concrète et vérifiable.
+4. **Transformation** : présenter le processus proposé et la place de l'humain.
+5. **Réduction du risque** : expliquer le pilote, les mesures et les validations.
+6. **Décision** : rendre la prochaine étape évidente.
 
 ## Écriture
 
@@ -20,6 +21,10 @@ La proposition ne doit pas ressembler à un catalogue de fonctionnalités. Elle 
 - Évite « solution innovante », « puissance de l'IA », « révolutionnaire », « sur mesure » et toute formule vide.
 - Explique les fonctionnalités par leur effet opérationnel.
 - Ne dramatise pas les douleurs.
+- Introduis les citations par une formule naturelle comme « Lors du premier échange, vous nous avez expliqué… ».
+- Utilise des citations courtes. La page doit reconnaître la parole du prospect, pas republier la transcription.
+- Après chaque citation, explique directement la réponse proposée, sa logique, la part humaine et la mesure prévue.
+- N'affiche pas « agent WhatsApp », « Codex » ou « Claude Code » comme une solution en soi. Ces outils ne sont nommés que si cela aide réellement le décideur à comprendre le fonctionnement.
 
 ## Statuts visibles
 
